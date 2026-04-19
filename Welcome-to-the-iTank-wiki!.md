@@ -1,4 +1,4 @@
-<img width="1146" height="1146" alt="双logo-黑底白字2026 拷贝" src="https://github.com/user-attachments/assets/05f1f4fd-4d4d-4921-ad37-0ab1e6728481" />
+<img width="320" height="320" src="https://github.com/user-attachments/assets/05f1f4fd-4d4d-4921-ad37-0ab1e6728481" />
 
 iTank is a fan-made project by a player and is the author's third addon. It's coming from same name WeakAuras project.
 
